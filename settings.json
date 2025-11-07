@@ -1,0 +1,8 @@
+{
+    // ตั้งค่า Formatter เมื่อกดบันทึก (แนะนำ)
+    "editor.formatOnSave": true,
+    // (ไม่บังคับ) ตั้งค่า Formatter เมื่อมีการวางโค้ด
+    "editor.formatOnPaste": false,
+    // (ไม่บังคับ) ตั้งค่า Formatter เมื่อพิมพ์
+    "editor.formatOnType": false
+}

@@ -1,0 +1,10 @@
+# ไฟล์ .gitignore
+
+# สิ่งที่ควรเพิ่มเข้าไปในไฟล์ .gitignore
+/vendor/
+/node_modules/
+/composer.lock
+/npm-debug.log
+
+# 🚨 ข้อมูลสำคัญ: ไฟล์ Environment Variables
+.env
